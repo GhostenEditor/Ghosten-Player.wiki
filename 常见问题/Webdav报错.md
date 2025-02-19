@@ -1,0 +1,11 @@
+# Webdav报错
+
+由于个人时间有限，目前Webdav仅测试过IIS和alist，其他可能会出现问题，欢迎大家提issue，我会尽快修复🙂
+
+## alist
+
+当使用alist作为服务端时，应注意Url格式为 `http[s]://domain:port/dav/`，如果漏掉了`/dav`会连接失败
+
+## 其他
+
+https暂不支持自签证书
