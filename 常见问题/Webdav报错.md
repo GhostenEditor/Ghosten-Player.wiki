@@ -1,6 +1,6 @@
 # Webdav报错
 
-由于个人时间有限，目前Webdav仅测试过IIS和alist，其他可能会出现问题，欢迎大家提issue，我会尽快修复🙂
+由于个人时间有限，目前Webdav仅测试过IIS、alist、tfcenter和123pan，其他可能会出现问题，欢迎大家提issue，我会尽快修复🙂
 
 ## alist
 
@@ -8,4 +8,5 @@
 
 ## 其他
 
-https暂不支持自签证书
+1. https暂不支持自签证书
+2. 尽量不要使用匿名登录，匿名登录Webdav大概率会失败
