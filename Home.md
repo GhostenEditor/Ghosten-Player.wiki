@@ -1,1 +1,1 @@
-Welcome to the Ghosten-Player wiki!
+# Welcome to the Ghosten-Player wiki!
